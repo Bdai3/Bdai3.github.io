@@ -104,14 +104,14 @@ export default function socialMedia() {
         </a>
       ) : null}
 
-      {socialMediaLinks.stackoverflow ? (
+      {socialMediaLinks.itchio ? (
         <a
-          href={socialMediaLinks.stackoverflow}
-          className="icon-button stack-overflow"
+          href={socialMediaLinks.itchio}
+          className="icon-button itchio"
           target="_blank"
           rel="noopener noreferrer"
         >
-          <i className="fab fa-stack-overflow"></i>
+          <i class="fa-brands fa-itch-io"></i>
           <span></span>
         </a>
       ) : null}
